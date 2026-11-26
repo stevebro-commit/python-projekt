@@ -5,11 +5,11 @@ Name2 = input ("enter a second name of your choice:").lower().replace(" ", "")
 print ("you have entered :" , Name1, "and" , Name2)
 for letters in (Name1):
    if letters in Name2:
-      Name1= Name1.replace(letters, "") # delete the letters 
+      Name1= Name1.replace(letters, "") # delete the letters and space between the rest letters 
       Name2 = Name2.replace(letters, "")
 print("the rest of Name1 is" , Name1)
 print("the rest of Name 2 is" , Name2)
-n = len(Name1) + len(Name2)
+n = len(Name1) + len(Name2) # count the remeaning letters 
 print ("the remeaning letters is" , n)
 flame_liste = ["Friends" , "Love" , "Affectionate" , "Marriage" , "Enemies" , "Sibling"]
 if n == 0:
