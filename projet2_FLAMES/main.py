@@ -1,34 +1,28 @@
 print ("HELLO; welcome to a FLAME Game")
-while True :
-  try :
+while True :# force the User to enter what is valid according to the instruction
     Name1 = input ("enter a first name of your choice:").lower().replace(" ", "")
-    # it take to names as imput, convert them to a  Lowercase , and remove space
-    if not Name1.isalpha():
+    #  convert the name to a  Lowercase , and remove space 
+    if not Name1.isalpha():# check if the name contains only alphabetic characters.
        print ("please enter only Letters")
        continue
     break
-  except ValueError :
-     print ("please enter only Letters")
 while True :
-  try :
     Name2 = input ("enter a second name of your choice:").lower().replace(" ", "")
     if not Name2.isalpha():
        print ("please enter only Letters")
        continue
     break
-  except ValueError :
-      print ("please enter only Letters")
-letters1 = list(Name1)
+letters1 = list(Name1) # convert the string to a list
 letters2 = list(Name2)
 for letters in letters1[:]:
       if letters in letters2:
-        letters1.remove(letters) # delete the letters and space between the rest letters 
+        letters1.remove(letters) 
         letters2.remove(letters)
-n = len(letters1) + len(letters2) # count the remeaning letters 
+n = len(letters1) + len(letters2) # count the total numbers of remeaning letters 
 print ("the remaining letters is" , n)
 flame_liste = ["Friends" , "Love" , "Affectionate" , "Marriage" , "Enemies" , "Sibling"]
-if n == 0:
-  print("no Letters remaining no relationship")
+if n == 0 :
+  print("no Letters remaining , no relationship")
 else:
     index = 0
     while len (flame_liste) > 1:
