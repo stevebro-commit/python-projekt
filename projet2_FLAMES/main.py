@@ -28,4 +28,4 @@ else:
     while len (flame_liste) > 1:
         index = (index + n - 1) % len (flame_liste) 
         flame_liste.pop(index)
-    print("the relationship between" Name1 "and" Name2 "is" , flame_liste[0])
+    print ("the relationship between" , Name1 , "and" , Name2 , "is" , flame_liste[0])
