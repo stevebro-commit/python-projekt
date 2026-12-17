@@ -2,7 +2,7 @@ import time
 print ("welcome to Countdown Game")
 while True:
   try:
-    t = int(input("enter a Number of your choice: "))
+    t = int(float(input("enter a Number of your choice: ").replace(",",".")))
     if t <= 0:
       print("please enter a positive Number greated than 0")
     else:
