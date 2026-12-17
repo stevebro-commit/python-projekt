@@ -3,15 +3,17 @@ print ("welcome to Countdown Game")
 while True:
   try:
     t = int(input("enter a Number of your choice: "))
+    if t <= 0:
+      print("please enter a positive Number greated than 0")
+    else:
+      break
   except ValueError:
-    print ("enter a Nunber please")
-    continue
-  break
+    print ("invalid input, enter a Nunber please")
 def countdown (t):
    while t>0:
-    mins,secs = divmod(t, 60)
-    print("{:02d}:{:02d}".format(mins, secs), end='\r')
-    time.sleep(1)
+    mins,secs = divmod(t, 60) # pour obtenir les minutes et seconde
+    print("{:02d}:{:02d}".format(mins, secs), end='\r') # affiche le compte a rebours sur la meme ligne
+    time.sleep(1) # permet de compter par 1 seconde
     t -= 1
    print("fire in the hole!")
 countdown (t)
